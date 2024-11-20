@@ -39,3 +39,11 @@ Current and Missing stats are used for stats that cna be lost and gained periodi
 The current stat is a snapshot of the stat at a given point in time. It is displayed as a number that usually is below the maximum of that stat.
 
 The missing stat is calculated relative to the current and max stat.
+
+# Calculation Formulas
+
+## Stat Per Level
+### Special Case: Attack Speed
+## Resistances
+### Calculating Effective Resistance
+### Calculating Damage Reduction
