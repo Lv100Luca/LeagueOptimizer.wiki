@@ -1,1 +1,1 @@
--
+# These are some formulas used to calculate certian things
