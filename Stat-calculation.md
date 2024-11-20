@@ -30,3 +30,12 @@ The Bonus value of a stat (ignoring any inate abilities) will have a defaukt of 
 The `Total` Value of a stat is a sum of the `Base` and `Bonus` values.
 
 Percent increases to a Stat (e.g. Rabadon's Deathcap) will take a percent of the `Total` stat and add it to the `Bonus` value.
+
+## Current and Missing Stat
+
+Current and Missing stats are used for stats that cna be lost and gained periodically (such as Health and Mana)
+
+### Current Stat
+The current stat is a snapshot of the stat at a given point in time. It is displayed as a number that usually is below the maximum of that stat.
+
+The missing stat is calculated relative to the current and max stat.
