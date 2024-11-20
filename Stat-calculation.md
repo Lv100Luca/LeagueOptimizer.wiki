@@ -1,4 +1,4 @@
-## Overview Stats
+# Overview Stats
 For all stats in the game there are 3 variants of that stat:
 - Base AD
 - Bonus AD
