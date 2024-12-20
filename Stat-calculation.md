@@ -83,3 +83,8 @@ $TotalAttackSpeed = baseAs + (bonusAs + g * (n - 1) * (0.7025 + 0.0175 * (n - 1)
 ## Resistances
 ### Calculating Effective Resistance
 ### Calculating Damage Reduction
+
+```cs
+public class Test {
+{
+```
